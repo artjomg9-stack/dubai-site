@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Dubai</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+
+    body{
+      margin:0;
+      font-family:Poppins;
+      background:black;
+      color:white;
+    }
+
+    /* 🔥 ГЛАВНЫЙ ЭКРАН */
+
+    .hero{
+      height:100vh;
+      background:url("https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1920&q=100") center/cover;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:70px;
+      background:rgba(0,0,0,0.5);
+      padding:20px 40px;
+      border-radius:20px;
+      color:gold;
+    }
+
+    /* 🔥 СЕКЦИИ */
+
+    section{
+      padding:100px 20px;
+      max-width:1100px;
+      margin:auto;
+      text-align:center;
+    }
+
+    h2{
+      color:gold;
+      font-size:40px;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:18px;
+      line-height:1.8;
+      color:#ccc;
+    }
+
+    /* 🔥 КАРТОЧКИ */
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:30px;
+      margin-top:60px;
+    }
+
+    .card{
+      text-decoration:none;
+      color:white;
+      border-radius:20px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .card img{
+      width:100%;
+      height:400px;
+      object-fit:cover;
+      transition:0.5s;
+    }
+
+    .card:hover img{
+      transform:scale(1.1);
+    }
+
+    .card span{
+      position:absolute;
+      bottom:15px;
+      left:15px;
+      background:rgba(0,0,0,0.7);
+      padding:8px 15px;
+      border-radius:10px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- 🔥 ПЕРВЫЙ ЭКРАН -->
+
+<div class="hero">
+  <h1>DUBAI — CITY OF FUTURE</h1>
+</div>
+
+<!-- 🔥 О ГОРОДЕ -->
+
+<section>
+  <h2>О Дубае</h2>
+
+  <p>
+    Дубай — это город будущего, где современные технологии сочетаются с роскошью и уникальной архитектурой. Здесь находятся самые высокие небоскрёбы, искусственные острова и огромные торговые центры. Туристы со всего мира приезжают сюда ради незабываемых видов, пляжей, пустынных сафари и невероятной ночной жизни.
+  </p>
+</section>
+
+<!-- 🔥 МЕСТА -->
+
+<section>
+
+  <h2>Лучшие места</h2>
+
+  <div class="grid">
+
+    <a href="burj.html" class="card">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=100">
+      <span>Burj Khalifa</span>
+    </a>
+
+    <a href="marina.html" class="card">
+      <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1600&q=100">
+      <span>Dubai Marina</span>
+    </a>
+
+    <a href="palm.html" class="card">
+      <img src="https://images.unsplash.com/photo-1580674684081-7617fbf3d745?auto=format&fit=crop&w=1600&q=100">
+      <span>Palm Jumeirah</span>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- 🔥 ЕЩЁ СЕКЦИЯ -->
+
+<section>
+
+  <h2>Почему стоит посетить</h2>
+
+  <p>
+    Этот город предлагает уникальный опыт: катание по пустыне на джипах, ужины на высоте небоскрёбов, прогулки по роскошным набережным и шопинг в крупнейших моллах мира. Дубай постоянно развивается и удивляет новыми проектами, превращаясь в одно из самых технологичных мест на планете.
+  </p>
+
+</section>
+
+</body>
+</html>
+
